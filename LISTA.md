@@ -12,6 +12,10 @@ python3 python/ex01.py
 java java/Ex01.java        # Java 11+ roda o arquivo direto, sem compilar antes
 ```
 
+No IntelliJ: abra esta pasta (`File → Open`), abra um `ExNN.java` e clique na seta verde ao lado do `main`. A saída e a digitação ficam no painel **Run** embaixo.
+
+As resoluções estão guardadas no branch `resolucoes` (`git show resolucoes:java/Ex01.java`). Tente antes de olhar!
+
 Leitura do teclado: em Python use `input()`; em Java use `Scanner sc = new Scanner(System.in);`.
 
 ---

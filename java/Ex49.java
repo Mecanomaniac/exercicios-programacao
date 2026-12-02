@@ -4,48 +4,13 @@
  * todos falarem.
  */
 
-import java.util.List;
+import java.util.Scanner;
 
 public class Ex49 {
     public static void main(String[] args) {
-        List<Animal> animais = List.of(
-            new Cachorro("Rex"), new Gato("Mimi"), new Cachorro("Bidu"), new Gato("Frajola"));
-        for (Animal animal : animais) {
-            System.out.println(animal.nome + ": " + animal.falar());
-        }
-    }
-}
+        Scanner sc = new Scanner(System.in);
 
-class Animal {
-    final String nome;
+        // Escreva sua solução aqui
 
-    Animal(String nome) {
-        this.nome = nome;
-    }
-
-    String falar() {
-        return "...";
-    }
-}
-
-class Cachorro extends Animal {
-    Cachorro(String nome) {
-        super(nome);
-    }
-
-    @Override
-    String falar() {
-        return "Au au!";
-    }
-}
-
-class Gato extends Animal {
-    Gato(String nome) {
-        super(nome);
-    }
-
-    @Override
-    String falar() {
-        return "Miau!";
     }
 }

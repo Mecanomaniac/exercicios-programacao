@@ -1,3 +1,6 @@
 __pycache__/
 *.class
 contatos.txt
+out/
+.idea/workspace.xml
+.idea/shelf/
